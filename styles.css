@@ -16,7 +16,7 @@ h3{font-size:1.3rem}
 .site-header{font-family:var(--sans);background:var(--white);color:var(--ink);border-bottom:1px solid var(--line)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;min-height:83px;gap:1.5rem}
 .brand{display:inline-block;flex:none;padding:.35rem 0}
-.logo{display:block;width:182px;height:auto;background:#fff;padding:5px 7px;border-radius:6px}
+.logo{display:block;width:182px;height:auto;padding:5px 7px;border-radius:6px}
 .nav{display:flex;align-items:center;gap:clamp(.65rem,1.8vw,1.65rem);font-size:1.12rem;font-weight:600}
 .nav a{color:var(--ink);padding:.45rem 0;border-bottom:2px solid transparent}
 .nav a:hover,.nav a[aria-current]{color:var(--teal);border-color:var(--teal)}
